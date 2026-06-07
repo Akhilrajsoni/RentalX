@@ -1,0 +1,78 @@
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+
+# Testing
+/coverage
+/.nyc_output
+
+# Next.js build output
+.next/
+out/
+
+# Production build output
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+.metadata/
+
+# Java/Maven/Gradle build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+/build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Flutter/Dart build outputs
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/ios/.symlinks/
+/ios/Flutter/Debug.xcconfig
+/ios/Flutter/Release.xcconfig
+/ios/Flutter/Generated.xcconfig
+/android/local.properties
+/android/.gradle/
+/android/app/local.properties
+/android/key.properties
+*.flutter-plugins
+*.flutter-plugins-dependencies
